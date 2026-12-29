@@ -1,0 +1,27 @@
+# SatoriYoukai
+
+## AI and tools
+
+- [Mathematics after ASI](https://github.com/SatoriYoukai/mathematics-after-asi) — A position paper on testing whether mathematical discovery can help AI systems improve their successors.
+- [current-affairs-benchmark](https://github.com/SatoriYoukai/current-affairs-benchmark) — Dated questions and a reproducible baseline for testing recall of current events.
+- [deputy-commander](https://github.com/SatoriYoukai/deputy-commander) — A skill for coordinating coding agents.
+- [assistport](https://github.com/SatoriYoukai/assistport) — Temporary, user-authorized access to Windows for people and agents.
+
+## [Math](https://github.com/SatoriYoukai/SatoriYoukai/tree/main/math)
+
+[Borsuk partitions](https://github.com/SatoriYoukai/SatoriYoukai/blob/main/math/README.md#borsuk-partitions) · [Convex geometry](https://github.com/SatoriYoukai/SatoriYoukai/blob/main/math/README.md#convex-geometry) · [Metric geometry](https://github.com/SatoriYoukai/SatoriYoukai/blob/main/math/README.md#metric-geometry) · [Analysis](https://github.com/SatoriYoukai/SatoriYoukai/blob/main/math/README.md#analysis) · [Probability](https://github.com/SatoriYoukai/SatoriYoukai/blob/main/math/README.md#probability) · [Algebra and number theory](https://github.com/SatoriYoukai/SatoriYoukai/blob/main/math/README.md#algebra-and-number-theory) · [Topology and combinatorics](https://github.com/SatoriYoukai/SatoriYoukai/blob/main/math/README.md#topology-and-combinatorics)
+
+## [Old](https://github.com/SatoriYoukai/SatoriYoukai/tree/main/old)
+
+Earlier projects in machine learning, data processing and education.
+
+<details>
+<summary>Forks</summary>
+
+**Math**  
+[CrouzeixConjecture](https://github.com/SatoriYoukai/CrouzeixConjecture) · [formal-conjectures](https://github.com/SatoriYoukai/formal-conjectures) · [leaps-in-bounds](https://github.com/SatoriYoukai/leaps-in-bounds) · [pequalnp-proofs](https://github.com/SatoriYoukai/pequalnp-proofs)
+
+**Tools**  
+[cc-switch](https://github.com/SatoriYoukai/cc-switch) · [codex](https://github.com/SatoriYoukai/codex) · [new-api](https://github.com/SatoriYoukai/new-api)
+
+</details>
