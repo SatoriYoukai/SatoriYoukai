@@ -2,6 +2,7 @@
 
 ## AI and tools
 
+- [RoboHatchery](https://github.com/SatoriYoukai/RoboHatchery) — An open-source robotics simulation platform. Reproducible recipes show how a robot assembles a rover and how to transfer a walking policy between G1 models.
 - [Mathematics after ASI](https://github.com/SatoriYoukai/mathematics-after-asi) — A position paper on testing whether mathematical discovery can help AI systems improve their successors.
 - [current-affairs-benchmark](https://github.com/SatoriYoukai/current-affairs-benchmark) — Dated questions and a reproducible baseline for testing recall of current events.
 - [deputy-commander](https://github.com/SatoriYoukai/deputy-commander) — A skill for coordinating coding agents.
