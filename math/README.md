@@ -80,3 +80,6 @@ See the individual repositories for manuscripts and the scope of any accompanyin
 
 **Combinatorics on words**  
 [Birecurrent sets](https://github.com/SatoriYoukai/birecurrent-counterexample) · [Schützenberger’s factorization conjecture](https://github.com/SatoriYoukai/schutzenberger-counterexample)
+
+**Graph algorithms**  
+[Odd cycle packings and geometric cliques](https://github.com/SatoriYoukai/odd-girth-cliques)
