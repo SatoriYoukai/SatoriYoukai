@@ -13,7 +13,7 @@ See the individual repositories for manuscripts and the scope of any accompanyin
 [Symmetry](https://github.com/SatoriYoukai/borsuk-symmetry) · [Reflections](https://github.com/SatoriYoukai/borsuk-reflections) · [Sections](https://github.com/SatoriYoukai/borsuk-sections) · [Packing conditions](https://github.com/SatoriYoukai/borsuk-packing-conditions) · [Completion](https://github.com/SatoriYoukai/borsuk-completion) · [Five parts in three dimensions](https://github.com/SatoriYoukai/borsuk-three-five)
 
 **Graphs and spherical geometry**  
-[Diameter forests](https://github.com/SatoriYoukai/borsuk-diameter-forests) · [Diameter triangles](https://github.com/SatoriYoukai/borsuk-diameter-triangles) · [Spherical edges](https://github.com/SatoriYoukai/borsuk-spherical-edges) · [Spherical sets](https://github.com/SatoriYoukai/borsuk-spherical-sets) · [Anti-self-polar polytopes](https://github.com/SatoriYoukai/borsuk-anti-self-polar) · [Planar links](https://github.com/SatoriYoukai/borsuk-planar-links)
+[Diameter forests](https://github.com/SatoriYoukai/borsuk-diameter-forests) · [Diameter triangles](https://github.com/SatoriYoukai/borsuk-diameter-triangles) · [Spherical edges](https://github.com/SatoriYoukai/borsuk-spherical-edges) · [Spherical sets](https://github.com/SatoriYoukai/borsuk-spherical-sets) · [Anti-self-polar polytopes](https://github.com/SatoriYoukai/borsuk-anti-self-polar) · [Planar links](https://github.com/SatoriYoukai/borsuk-planar-links) · [Ten Kempe pairs](https://github.com/SatoriYoukai/ten-kempe-pairs)
 
 ## Convex geometry
 
