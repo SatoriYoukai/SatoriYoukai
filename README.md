@@ -4,7 +4,9 @@
 
 - [RoboHatchery](https://github.com/SatoriYoukai/RoboHatchery) — An open-source robotics simulation platform. Reproducible recipes show how a robot assembles a rover and how to transfer a walking policy between G1 models.
 - [Mathematics after ASI](https://github.com/SatoriYoukai/mathematics-after-asi) — A position paper on testing whether mathematical discovery can help AI systems improve their successors.
+- [math-transfer-pilot](https://github.com/SatoriYoukai/math-transfer-pilot) — A test of whether training data from a counterexample in coding theory help a model find unique paths in new graphs.
 - [current-affairs-benchmark](https://github.com/SatoriYoukai/current-affairs-benchmark) — Dated questions and a reproducible baseline for testing recall of current events.
+- [lean-model-regressions](https://github.com/SatoriYoukai/lean-model-regressions) — Regression tests for optimization models in Lean, including a check that the gradient is evaluated at the intended point.
 - [deputy-commander](https://github.com/SatoriYoukai/deputy-commander) — A skill for coordinating coding agents.
 - [assistport](https://github.com/SatoriYoukai/assistport) — Temporary, user-authorized access to Windows for people and agents.
 

@@ -48,6 +48,9 @@ See the individual repositories for manuscripts and the scope of any accompanyin
 **Optimal transport**  
 [Monge maps for the signed determinant](https://github.com/SatoriYoukai/determinant-monge-ball)
 
+**Optimization**\
+[Stationarity in six dimensions](https://github.com/SatoriYoukai/six-dimensional-stationarity) · [Prediction error along a path (lower bound in Lean)](https://github.com/SatoriYoukai/six-dimensional-prediction-lean)
+
 ## Probability
 
 **Stationary processes and colorings**  
@@ -79,10 +82,13 @@ See the individual repositories for manuscripts and the scope of any accompanyin
 [Bestvina’s conjecture](https://github.com/SatoriYoukai/bestvina-index-eight) · [Cantor sets and separators](https://github.com/SatoriYoukai/borsuk-cantor) · [Joint avoidance](https://github.com/SatoriYoukai/joint-avoidance) · [Closed graph threshold](https://github.com/SatoriYoukai/closed-graph-threshold)
 
 **Combinatorics on words**  
-[Birecurrent sets](https://github.com/SatoriYoukai/birecurrent-counterexample) · [Schützenberger’s factorization conjecture](https://github.com/SatoriYoukai/schutzenberger-counterexample)
+[Birecurrent sets](https://github.com/SatoriYoukai/birecurrent-counterexample) · [Schützenberger’s factorization conjecture](https://github.com/SatoriYoukai/schutzenberger-counterexample) · [Positive code completion with a fixed length profile](https://github.com/SatoriYoukai/fixed-profile-completion)
 
 **Graph algorithms**  
 [Odd cycle packings and geometric cliques](https://github.com/SatoriYoukai/odd-girth-cliques)
 
 **Graph theory**  
 [High-girth projections](https://github.com/SatoriYoukai/high-girth-projections)
+
+**Golomb ruler packings**\
+[Bounds on the limiting density](https://github.com/SatoriYoukai/golomb-packing-bounds) · [Check the lower bounds in a browser](https://satoriyoukai.github.io/golomb-packing-bounds/)
